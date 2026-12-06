@@ -1,0 +1,40 @@
+/**
+ *IconButton class
+ *
+ * @version 1.0.0 - 06 dic. 2026
+ * @author Matias Belmar - mati.belmar0625@gmail.com
+ * @since 1.0.0 - 06 dic. 2026
+ *
+ **/
+
+.zone {
+    display: inline-flex;
+    padding: 16px;
+    margin: -16px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--size);
+    height: var(--size);
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: var(--color-bg);
+    color: var(--color-ink);
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: var(--shadow-btn);
+    transition: transform 0.35s var(--ease-out), box-shadow 0.25s ease;
+}
+
+.button:active {
+    box-shadow: var(--shadow-pressed);
+}
+
+.icon {
+    display: flex;
+    transition: transform 0.35s var(--ease-out);
+}
