@@ -1,0 +1,195 @@
+/**
+ *Navbar class
+ *
+ * @version 1.0.0 - 06 dic. 2026
+ * @author Matias Belmar - mati.belmar0625@gmail.com
+ * @since 1.0.0 - 06 dic. 2026
+ *
+ **/
+
+.header {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    z-index: 20;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100% - 32px);
+    overflow: hidden;
+    border-radius: 999px;
+    background: rgba(239, 234, 226, var(--nav-alpha, 1));
+    backdrop-filter: blur(var(--nav-blur, 0px));
+    -webkit-backdrop-filter: blur(var(--nav-blur, 0px));
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    box-shadow: 10px 10px 24px rgba(150, 138, 120, 0.38),
+    -10px -10px 24px rgba(255, 255, 255, 0.85),
+    inset 1px 1px 0 rgba(255, 255, 255, 0.6);
+    transition: background-color 0.3s ease;
+}
+
+.bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0 4px;
+    padding: 4px 8px;
+}
+
+.link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 0 12px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-ink);
+    text-decoration: none;
+    transition: opacity 0.25s ease;
+}
+
+.link:hover {
+    opacity: 0.55;
+}
+
+.number {
+    font-size: 15px;
+    letter-spacing: 0;
+    color: var(--color-muted);
+}
+
+.cta {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    margin-left: 8px;
+    padding: 0 18px;
+    border: 1px solid var(--color-ink);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-ink);
+    text-decoration: none;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.cta:hover {
+    background: var(--color-ink);
+    color: var(--color-offwhite);
+}
+
+.menuButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 40px;
+    padding: 0 12px;
+    border: 0;
+    background: transparent;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-ink);
+    cursor: pointer;
+}
+
+/* Dos rayitas que se convierten en una X */
+.lines {
+    position: relative;
+    width: 22px;
+    height: 12px;
+}
+
+.line {
+    position: absolute;
+    left: 0;
+    width: 22px;
+    height: 1.5px;
+    background: currentColor;
+    transition: transform 0.3s var(--ease-out);
+}
+
+.line:first-child {
+    top: 2px;
+}
+
+.line:last-child {
+    top: 8px;
+}
+
+.menuButton[aria-expanded='true'] .line:first-child {
+    transform: translateY(3px) rotate(30deg);
+}
+
+.menuButton[aria-expanded='true'] .line:last-child {
+    transform: translateY(-3px) rotate(-30deg);
+}
+
+/* Menú desplegable: se abre animando la altura máxima */
+.menu {
+    max-height: 0;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    padding: 0 22px;
+    transition: max-height 0.5s var(--ease-out), opacity 0.35s ease, visibility 0s linear 0.5s;
+}
+
+.menu[data-open='true'] {
+    max-height: 320px;
+    opacity: 1;
+    visibility: visible;
+    transition: max-height 0.5s var(--ease-out), opacity 0.35s ease, visibility 0s;
+}
+
+.menuList {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0 0 14px;
+    list-style: none;
+}
+
+.menuLink {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    min-height: 44px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--color-line);
+    font-size: 26px;
+    line-height: 1.1;
+    color: var(--color-ink);
+    text-decoration: none;
+    opacity: 0;
+    transform: translateY(-8px);
+    /* --delay hace que los links aparezcan uno tras otro */
+    transition: opacity 0.35s ease var(--delay), transform 0.45s var(--ease-out) var(--delay);
+}
+
+.menu[data-open='true'] .menuLink {
+    opacity: 1;
+    transform: none;
+}
+
+.menuNumber {
+    font-size: 14px;
+    color: var(--color-muted);
+}
+
+@media (max-width: 719px) {
+    .header {
+        width: calc(100% - 32px);
+        border-radius: 26px;
+    }
+
+    .bar {
+        justify-content: flex-end;
+    }
+}
