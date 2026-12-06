@@ -6,15 +6,23 @@
  * @since 1.0.0 - 06 dic. 2026
  *
  **/
+import { STACK } from './data/stack';
+import { PROJECTS } from './data/projects';
+import { StackCard } from './components/molecules/StackCard/StackCard';
+import { ProjectCard } from './components/molecules/ProjectCard/ProjectCard';
+import { SocialLinks } from './components/molecules/SocialLinks/SocialLinks';
+import { Navbar } from './components/organisms/Navbar/Navbar';
+
 function App() {
     return (
-        <main>
-            <section id="inicio" style={{ minHeight: '100vh' }}>Inicio</section>
-            <section id="sobre-mi" style={{ minHeight: '100vh' }}>Sobre mí</section>
-            <section id="proyectos" style={{ minHeight: '100vh' }}>Proyectos</section>
-            <section id="stack" style={{ minHeight: '100vh' }}>Stack</section>
-            <section id="contacto" style={{ minHeight: '100vh' }}>Contacto</section>
+        <>
+        <Navbar />
+        <main style={{ padding: 48, display: 'grid', gap: 40, maxWidth: 420 }}>
+            <SocialLinks />
+            <ProjectCard project={PROJECTS[0]} onView={(p) => alert(p.name)} />
+            <StackCard category={STACK[0]} />
         </main>
+        </>
     );
 }
 
