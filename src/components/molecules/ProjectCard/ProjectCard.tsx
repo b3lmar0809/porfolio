@@ -1,0 +1,8 @@
+/**
+*ProjectCard class
+*
+* @version 1.0.0 - 06 dic. 2026
+* @author Matias Belmar - mati.belmar0625@gmail.com
+* @since 1.0.0 - 06 dic. 2026
+*
+**/
