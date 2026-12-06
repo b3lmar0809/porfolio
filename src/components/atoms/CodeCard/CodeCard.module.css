@@ -1,8 +1,57 @@
 /**
-*CodeCard.module.css class
-*
-* @version 1.0.0 - 06 dic. 2026
-* @author Matias Belmar - mati.belmar0625@gmail.com
-* @since 1.0.0 - 06 dic. 2026
-*
-**/
+ *CodeCard class
+ *
+ * @version 1.0.0 - 06 dic. 2026
+ * @author Matias Belmar - mati.belmar0625@gmail.com
+ * @since 1.0.0 - 06 dic. 2026
+ *
+ **/
+
+.card {
+    min-width: 0;
+    background: var(--color-ink);
+    border: 1px solid rgba(27, 25, 22, 0.9);
+    color: var(--color-offwhite);
+    box-shadow: 0 30px 70px rgba(27, 25, 22, 0.18);
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 18px;
+    border-bottom: 1px solid rgba(241, 236, 228, 0.12);
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #4a443d;
+}
+
+.file {
+    margin-left: 8px;
+    font-size: 13px;
+    color: #a89f94;
+}
+
+.code {
+    padding: 24px 26px;
+    font-size: 15px;
+    line-height: 1.9;
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+.indent {
+    padding-left: 24px;
+}
+
+.keyword {
+    color: #a89f94;
+}
+
+.string {
+    color: var(--color-sand);
+}
