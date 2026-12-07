@@ -1,7 +1,7 @@
 /**
  *site class
  *
- * @version 1.0.0 - 06 dic. 2026
+ * @version 1.1.0 - 07 dic. 2026
  * @author Matias Belmar - mati.belmar0625@gmail.com
  * @since 1.0.0 - 06 dic. 2026
  *
@@ -13,7 +13,7 @@ export const SITE = {
     github: 'https://github.com/b3lmar0809',
     linkedin: '',
     instagram: '',
-    cvUrl: '',
+    cvUrl: '/CV-Matias-Belmar.pdf',
 } as const;
 
 export const getEmail = (): string => ['mati.belmar0625', 'gmail.com'].join('@');

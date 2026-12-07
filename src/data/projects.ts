@@ -30,7 +30,7 @@ export const PROJECTS: Project[] = [
     {
         id: 'barrioapp',
         number: '01',
-        category: 'SaaS · En producción',
+        category: 'SaaS',
         name: 'BarrioApp',
         description:
             'Plataforma de punto de venta y gestión para almacenes de barrio: ventas, inventario, reportes y finanzas. Arquitectura de microservicios desplegada en producción.',
