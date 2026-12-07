@@ -1,14 +1,13 @@
 /**
-*tokens class
-*
-* @version 1.0.0 - 06 dic. 2026
-* @author Matias Belmar - mati.belmar0625@gmail.com
-* @since 1.0.0 - 06 dic. 2026
-*
-**/
+ *tokens class
+ *
+ * @version 1.0.1 - 07 dic. 2026
+ * @author Matias Belmar - mati.belmar0625@gmail.com
+ * @since 1.0.0 - 06 dic. 2026
+ *
+ **/
 
-root {
-
+:root {
     --color-bg: #efeae2;
     --color-ink: #1b1916;
     --color-ink-soft: #4a443d;
@@ -24,14 +23,13 @@ root {
     --neu-light: rgba(255, 255, 255, 0.7);
     --neu-dark: rgba(150, 138, 120, 0.35);
     --neu-border: 1px solid rgba(255, 255, 255, 0.6);
+
     --shadow-card: 10px 10px 24px var(--neu-dark), -10px -10px 24px var(--neu-light);
     --shadow-btn: 6px 6px 14px rgba(150, 138, 120, 0.38), -6px -6px 14px var(--neu-light);
     --shadow-tile: 4px 4px 10px rgba(150, 138, 120, 0.32), -4px -4px 10px var(--neu-light);
-    --shadow-pressed: inset 4px 4px 10px rgba(150, 138, 120, 0.38),
-    inset -4px -4px 10px rgba(255, 255, 255, 0.65);
+    --shadow-pressed: inset 4px 4px 10px rgba(150, 138, 120, 0.38), inset -4px -4px 10px rgba(255, 255, 255, 0.65);
 
     --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
-
     --container: 1240px;
     --gutter: clamp(20px, 4vw, 48px);
 }

@@ -54,7 +54,7 @@ export const PROJECTS: Project[] = [
         name: 'VidalStore',
         description:
             'Caso de e-commerce para Desarrollo Cloud Native: API gateway y BFF en NestJS, mensajería con Kafka y despliegue en AWS y Azure, trabajado en equipo.',
-        tags: ['NestJS', 'Kafka', 'AWS', 'Azure'],
+        tags: ['NestJS','Express','Angular', 'Kafka','RabbitMQ', 'AWS', 'Azure'],
         shots: placeholderShots('VidalStore'),
     },
 ];

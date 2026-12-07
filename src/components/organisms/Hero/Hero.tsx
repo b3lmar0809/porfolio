@@ -98,7 +98,7 @@ export function Hero() {
 
                 <div className={styles.caption} style={captionStyle}>
                     <p>Desarrollo backend y full-stack</p>
-                    <p>Portafolio 2026</p>
+                    <p>Porfolio 2026</p>
                 </div>
 
                 <p className={styles.hint} style={{ opacity: phase.hint }} aria-hidden="true">

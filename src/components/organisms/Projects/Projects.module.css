@@ -1,0 +1,39 @@
+/**
+ *Projects class
+ *
+ * @version 1.0.0 - 07 dic. 2026
+ * @author Matias Belmar - mati.belmar0625@gmail.com
+ * @since 1.0.0 - 07 dic. 2026
+ *
+ **/
+.section {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    border-top: 1px solid var(--color-line);
+}
+
+.container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: clamp(32px, 4vw, 56px) var(--gutter) clamp(64px, 8vw, 104px);
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.title {
+    margin: 0;
+    text-align: center;
+    font-weight: 400;
+    font-size: clamp(36px, 4vw, 56px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+/* Tarjetas de 260 a 310 px; caben las que se pueda por fila, centradas */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 310px));
+    justify-content: center;
+    gap: 28px;
+}
