@@ -1,8 +1,65 @@
 /**
-*About.module class
-*
-* @version 1.0.0 - 07 dic. 2026
-* @author Matias Belmar - mati.belmar0625@gmail.com
-* @since 1.0.0 - 07 dic. 2026
-*
-**/
+ *About class
+ *
+ * @version 1.0.0 - 07 dic. 2026
+ * @author Matias Belmar - mati.belmar0625@gmail.com
+ * @since 1.0.0 - 07 dic. 2026
+ *
+ **/
+.section {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    border-top: 1px solid var(--color-line);
+}
+
+.container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: clamp(72px, 10vw, 140px) var(--gutter);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 56px;
+}
+
+.content {
+    flex: 1 1 520px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.title {
+    margin: 0;
+    font-weight: 400;
+    font-size: clamp(44px, 6vw, 84px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.text {
+    margin: 0;
+    max-width: 580px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--color-ink-soft);
+}
+
+.text strong {
+    font-weight: 600;
+    color: var(--color-ink);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px 28px;
+    padding-top: 8px;
+}
+
+.code {
+    flex: 1 1 400px;
+    min-width: 0;
+}
